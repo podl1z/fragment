@@ -1,0 +1,8 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/service_description" android:summary="@string/service_summary"
+    android:accessibilityFeedbackType="feedbackHaptic"
+    android:accessibilityEventTypes="typeViewClicked"
+    android:packageNames="ru.podl1z.fragment"
+    android:notificationTimeout="150"
+    android:canTakeScreenshot="true" android:canRetrieveWindowContent="false"
+    android:canRequestFilterKeyEvents="true" android:settingsActivity="ru.podl1z.fragment.MainActivity" />

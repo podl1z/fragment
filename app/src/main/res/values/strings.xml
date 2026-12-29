@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Фрагмент</string>
+    <string name="service_summary">Выделение и копирование части экрана</string>
+    <string name="service_description">По вашей команде служба делает снимок экрана и показывает рамку выделения. При включённом запуске кнопкой служба получает события клавиш и обрабатывает только громкость. В буфер обмена попадает выбранный фрагмент. Данные не отправляются в сеть.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#132623</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="TransparentCapture" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
